@@ -1,3 +1,8 @@
+---
+title: Inicio
+nav_order: 1
+---
+
 # Metabarcoding de eDNA para mamíferos terrestres
 
 Este repositorio documenta el flujo de trabajo bioinformático para detectar mamíferos terrestres en la UMA de Santa Cruz Nuevo, Puebla, a través del análisis de metabarcoding de DNA ambiental (eDNA).
