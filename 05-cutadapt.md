@@ -1,3 +1,8 @@
+---
+title: 5. Cutadapt
+nav_order: 6
+---
+
 ### Remoción de primers y limpieza con cutadapt
 
 Los primers son las secuencias que se añaden durante la PCR para amplificar la región de interés, en este caso, el set de primer utilizado es el siguiente:
