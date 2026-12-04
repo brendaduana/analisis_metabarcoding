@@ -1,0 +1,11 @@
+title: Análisis de metabarcoding
+description: Flujo bioinformático eDNA 12S – Santa Cruz Nuevo
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+
+search_enabled: true
+color_scheme: light
+
+aux_links:
+  "Ver en GitHub": "https://github.com/brendaduana/analisis_metabarcoding"
