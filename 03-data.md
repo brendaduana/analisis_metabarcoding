@@ -1,3 +1,8 @@
+---
+title: 3. Datos
+nav_order: 4
+---
+
 ### Preparación del directorio de trabajo e importación de datos crudos
 
 Ingresa al servidor utilizando tu usuario, contraseña e IP:
