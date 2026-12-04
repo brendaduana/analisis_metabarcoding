@@ -1,3 +1,8 @@
+---
+title: 2. PCR in silico
+nav_order: 3
+---
+
 # PCR in silico
 
 Este documento corresponde al **Paso 6** del pipeline, es la continuación del [`01-setup-database.md`](01-setup-database.md), que documenta los pasos de preparación del equipo y de la base de datos.
