@@ -1,3 +1,8 @@
+---
+title: 1. Preparar base de datos
+nav_order: 2
+---
+
 # Preparación del entorno de rCRUX
 
 En estos cinco pasos se prepara todo lo que rCRUX necesita antes de correr una PCR *in silico*:
