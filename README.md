@@ -1,6 +1,7 @@
 ---
 title: Inicio
 nav_order: 1
+permalink: /
 ---
 
 # Metabarcoding de eDNA para mamíferos terrestres
