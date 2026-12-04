@@ -1,3 +1,8 @@
+---
+title: 4. Control de calidad
+nav_order: 5
+---
+
 ### Reporte de Control de Calidad (QC)
 
 Posteriormente, se hará un reporte de control de calidad con `FastQC`, en formato `.html`, que permite revisar la calidad de las lecturas en cada posicion de la secuencia por muestra.
