@@ -1,3 +1,8 @@
+---
+title: 6. DADA2
+nav_order: 7
+---
+
 ### DADA2
 
 El proceso de secuenciación de amplicones introduce errores lo que dificulta la interpretación de los resultados. `DADA2` implementa un algoritmo que modela los errores introducidos durante la secuenciación de amplicones y utiliza dicho modelo para inferir la verdadera composición de la muestra. Reemplaza el paso de OTU, generando en su lugar tablas de mayor resolución de ASVs.
